@@ -1,3 +1,398 @@
-<a href="https://www.linkedin.com/in/vikas-basavaraja/" target="_blank">
-    Vikas B
-</a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vikas B Portfolio</title>
+<meta name="description" content="Vikas B, product manager for AI and workflow software in private credit and real estate lending.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a product manager's working portfolio: precise, calm, specific
+   IDEA   a credit agreement being abstracted: highlighted clauses become a clean, reviewed loan record
+   PICTURE the extraction pipeline drawn large: agreement, model, human review, loan record
+   COLOUR ice #dff1f7 ground, ink #06222e, highlighter pink #ff2e7e for what matters
+   TYPE   Space Grotesk for titles and figures, Inter for text
+   LAYOUT title across the top, pipeline full width beneath; case studies as bands, text beside their own drawing */
+:root{--disp:"Space Grotesk",Inter,system-ui,sans-serif;color-scheme:light dark;--bg:light-dark(#ffffff,#06222e);--ice:light-dark(#dff1f7,#0a2f3e);--ink:light-dark(#06222e,#e4f3f8);--mute:light-dark(#3d5d68,#9dbbc6);--line:light-dark(#b7d5df,#1f4c5c);--card:light-dark(#ffffff,#0d3546);--pink:#ff2e7e;--hl:light-dark(#ffc2d8,#7a1840)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0 0 .8em}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.lbl{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--ice) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav .me{font-family:var(--disp);font-weight:700;font-size:18px;text-decoration:none;margin-right:auto}
+nav a.l{text-decoration:none;font-size:15px;padding:8px 0}
+nav a.l:hover{text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--pink)}.btn.solid:hover{background:var(--pink);color:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+</style>
+<nav aria-label="Main"><div class="wrap">
+  <a class="me" href="#top">Vikas B</a>
+  <a class="l" href="#work">Work</a>
+  <a class="l" href="#more">Projects</a>
+  <a class="l" href="#experience">Experience</a>
+  <a class="l" href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{background:var(--ice)}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:36px}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:700}
+.hero .role{font-family:var(--disp);font-size:clamp(22px,2.6vw,30px);font-weight:500;margin-top:10px;line-height:1.2}
+.hero .intro{font-size:17px;max-width:62ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.mail{font-size:14px;color:var(--mute);margin-top:10px}
+@media(max-width:820px){.hero .top{grid-template-columns:1fr}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Vikas B</h1>
+      <p class="role">Product manager for AI and workflow software in private credit and real estate lending.</p>
+    </div>
+    <div>
+      <p class="intro">I've spent 2.5+ years at Oxane Partners turning manual loan-servicing work into product, after 1.5 years building core banking and payments software at Oracle. MBA from IIT Kharagpur. Based in Gurugram, relocating to Bengaluru.</p>
+      <div class="cta">
+        <a class="btn solid" href="mailto:vikas.b2.iitkgp@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/vikas-basavaraja/">LinkedIn</a>
+        <a class="btn" href="https://github.com/Vikasb98">GitHub</a>
+        <a class="btn" href="Vikas_B_Resume.pdf">Resume (PDF)</a>
+      </div>
+      <p class="mail">vikas.b2.iitkgp@gmail.com</p>
+    </div>
+  </div>
+
+<style>
+.pipe{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.pipe::before{content:"";position:absolute;left:4%;right:4%;top:92px;height:2px;background:repeating-linear-gradient(90deg,var(--ink) 0 8px,transparent 8px 14px);opacity:.35}
+.tok{position:absolute;top:86px;left:4%;width:14px;height:14px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 5px color-mix(in srgb,var(--pink) 25%,transparent);animation:go 7s linear infinite}
+@keyframes go{from{left:4%}to{left:calc(96% - 14px)}}
+.st{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column}
+.st .art{height:150px;margin-bottom:14px;display:flex;flex-direction:column;justify-content:center;gap:7px}
+.st h3{font-size:19px;margin-bottom:4px}.st p{font-size:14px;color:var(--mute);margin:0}
+.n{font-family:var(--disp);font-size:13px;color:var(--pink);font-weight:600;margin-bottom:6px}
+.page{height:150px;border:1px solid var(--line);border-radius:4px;padding:12px 14px;display:flex;flex-direction:column;gap:7px;background:light-dark(#fff,#0b2f3e);box-shadow:6px 6px 0 -1px var(--ice),6px 6px 0 0 var(--line)}
+.page i{display:block;height:7px;border-radius:2px;background:var(--line)}
+.page i.h{background:var(--hl);outline:2px solid color-mix(in srgb,var(--pink) 60%,transparent)}
+.chip{align-self:flex-start;font-size:13px;padding:5px 10px;border-radius:99px;background:var(--hl);font-weight:500}
+.rv{display:flex;justify-content:space-between;gap:8px;font-size:13px;border-bottom:1px solid var(--line);padding:6px 0}
+.rv b{font-weight:600;white-space:nowrap}
+.tag{font-size:12px;padding:1px 8px;border-radius:99px;border:1px solid var(--ink);white-space:nowrap}
+.tag.ok{background:var(--ink);color:var(--bg)}
+.rec{font-size:13px;border-collapse:collapse;width:100%}
+.rec td{padding:5px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.rec td:last-child{text-align:right;font-weight:600}
+.cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;margin-top:16px}
+@media(max-width:900px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}.pipe::before,.tok{display:none}}
+@media(max-width:560px){.pipe{grid-template-columns:1fr}.st .art{height:auto}.page{height:130px}}
+</style>
+  <div class="pipe" aria-label="How the AI contract extraction feature works">
+    <span class="tok" aria-hidden="true"></span>
+    <div class="st"><div class="n">Step 1</div>
+      <div class="art"><div class="page" aria-hidden="true"><i style="width:92%"></i><i style="width:80%"></i><i class="h" style="width:66%"></i><i style="width:88%"></i><i style="width:74%"></i><i class="h" style="width:58%"></i><i style="width:90%"></i><i class="h" style="width:46%"></i><i style="width:70%"></i></div></div>
+      <h3>Credit agreement</h3><p>200+ pages of legal text, with the terms a loan record needs buried inside.</p></div>
+    <div class="st"><div class="n">Step 2</div>
+      <div class="art"><span class="chip">Facility amount</span><span class="chip">Margin</span><span class="chip">Maturity date</span><span class="chip">Interest period</span></div>
+      <h3>LLM extraction</h3><p>An Azure-hosted model drafts each field from the document.</p></div>
+    <div class="st"><div class="n">Step 3</div>
+      <div class="art"><div class="rv"><span>Margin</span><span class="tag ok">Accepted</span></div><div class="rv"><span>Maturity date</span><span class="tag">Corrected</span></div><div class="rv"><span>Facility amount</span><span class="tag ok">Accepted</span></div><div class="rv"><span>Interest period</span><span class="tag ok">Accepted</span></div></div>
+      <h3>Human review</h3><p>A person accepts or corrects every field. The AI drafts; people decide.</p></div>
+    <div class="st"><div class="n">Step 4</div>
+      <div class="art"><table class="rec"><tr><td>Borrower</td><td>Northgate Property Ltd</td></tr><tr><td>Facility</td><td>Term loan A</td></tr><tr><td>Amount</td><td>GBP 120m</td></tr><tr><td>Margin</td><td>3.25%</td></tr><tr><td>Maturity</td><td>30 Sep 2031</td></tr></table></div>
+      <h3>Structured loan record</h3><p>Clean, reviewed data the servicing platform can use.</p></div>
+  </div>
+  <div class="cap"><span class="lbl">How my AI contract extraction feature works, now in production. Loan terms shown are made up.</span><a class="lbl" href="#work">Read the case study</a></div>
+</div></header>
+
+<style>
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px;align-items:start}
+.case h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:14px}
+.case h3{font-size:17px;margin:20px 0 6px}
+.case ul{margin:0;padding-left:1.1em}.case li{margin-bottom:6px}
+.alt{background:var(--ice)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.big{font-family:var(--disp);font-weight:700;font-size:clamp(44px,6vw,64px);line-height:1;color:var(--pink)}
+.bars{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 14px;align-items:center;margin-top:18px;font-size:14px}
+.track{height:26px;background:color-mix(in srgb,var(--line) 45%,transparent);border-radius:4px;display:flex;overflow:hidden}
+.seg{height:100%}
+.v{font-family:var(--disp);font-weight:600;white-space:nowrap;text-align:right}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.sec-h{font-size:clamp(28px,3.4vw,40px);margin-bottom:28px}
+@media(max-width:820px){.case{grid-template-columns:1fr}}
+</style>
+<main>
+<section class="band" id="work"><div class="wrap">
+  <h2 class="sec-h">Selected work</h2>
+  <div class="case">
+    <div>
+      <h2>AI contract extraction, from my prototype to production</h2>
+      <p>Servicing teams read 200+ page credit agreements to pull out the terms each loan record needs. It took about an hour per agreement.</p>
+      <h3>What I did</h3>
+      <ul>
+        <li>Built the proof of concept myself in Python on an Azure-hosted LLM, then led the rollout to production with engineering and QA.</li>
+        <li>Designed review into the workflow: every extracted field is accepted or corrected by a person.</li>
+        <li>Designed the evaluation: answers benchmarked against a verified reference set as exact match, partial match, mismatch or missed, plus a dashboard tracking accuracy across 2,300+ results and 60+ contract fields, by month and document template.</li>
+      </ul>
+      <h3>Why it matters</h3>
+      <p>Tracking accuracy by field and by template shows where the model is weak, so each improvement goes where it matters.</p>
+    </div>
+    <div class="panel">
+      <div class="big">88% less</div>
+      <p class="lbl">manual effort per agreement</p>
+      <div class="bars">
+        <span>Before</span><div class="track"><div class="seg" style="width:100%;background:var(--ink)"></div></div><span class="v">~60 min</span>
+        <span>Now</span><div class="track"><div class="seg" style="width:5%;background:var(--pink)"></div><div class="seg" style="width:6.7%;background:var(--ink)"></div></div><span class="v">7 min</span>
+      </div>
+      <div class="key"><span><i style="background:var(--ink)"></i>Manual reading or review</span><span><i style="background:var(--pink)"></i>3 min of AI processing</span><span>then 4 min of human review</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.steps{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 14px}
+.steps i{width:16px;height:16px;border-radius:3px;border:1.5px solid var(--ink);opacity:.55}
+.into{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;flex-wrap:wrap}
+.into .arrow{font-family:var(--disp);font-size:22px;color:var(--pink)}
+.pill{padding:8px 14px;border-radius:99px;background:var(--ink);color:var(--bg)}
+</style>
+<section class="band alt"><div class="wrap">
+  <div class="case">
+    <div class="panel">
+      <p class="lbl">20+ interdependent servicing steps</p>
+      <div class="steps" aria-hidden="true" id="steps"></div>
+      <div class="into"><span class="arrow">&rarr;</span><span class="pill">One workflow, human approval kept</span></div>
+      <div class="bars">
+        <span>Before</span><div class="track"><div class="seg" style="width:100%;background:var(--ink)"></div></div><span class="v">~5 min</span>
+        <span>Now</span><div class="track"><div class="seg" style="width:6.7%;background:var(--pink)"></div></div><span class="v">20 s</span>
+      </div>
+      <p class="lbl" style="margin-top:12px">Processing time per loan event, 93% faster</p>
+    </div>
+    <div>
+      <h2>Loan rollovers, merges and splits in one step</h2>
+      <p>When a loan rolls over, merges or splits, servicers had to work through 20+ interdependent steps by hand.</p>
+      <h3>How I found it</h3>
+      <p>Competitive research, product demos and interviews with loan servicers in the US, Europe and Japan showed this was where their time went.</p>
+      <h3>What shipped</h3>
+      <p>Workflows that run the steps automatically while keeping the human approvals that loan changes need. Processing went from about 5 minutes to 20 seconds per event.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.task{font-size:14px}
+.task .t{font-family:var(--disp);font-weight:600;font-size:18px;margin-bottom:10px}
+.rule{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;border-radius:8px;background:var(--ice);margin-bottom:12px}
+.rule b{font-weight:600}
+.sub{list-style:none;padding:0;margin:0 0 14px}
+.sub li{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.box{width:16px;height:16px;border:1.5px solid var(--ink);border-radius:3px;flex:none}
+.box.d{background:var(--ink)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
+.flow span{padding:4px 10px;border-radius:99px;border:1px solid var(--line)}
+.flow .on{border-color:var(--ink);font-weight:600}
+.flow .x{color:var(--pink);border:0;padding:0}
+.meter{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;margin-top:8px;font-size:14px}
+.meter .track{grid-column:1/-1;height:12px}
+</style>
+<section class="band"><div class="wrap">
+  <div class="case">
+    <div>
+      <h2>Task Tracker: a lightweight Jira for private credit teams</h2>
+      <p>Oxane's workflow tool handled reminders and simple recurring tasks, but private credit work runs on rules like "five business days after quarter-end". I built Task Tracker from scratch to close that gap.</p>
+      <h3>What I designed</h3>
+      <ul>
+        <li>Recurring tasks, parent tasks and subtasks, reminders and custom fields, with due dates calculated from business-day rules.</li>
+        <li>Stage transitions with allowed paths, so nobody can skip a required step.</li>
+        <li>Workflow status connected to approval and loan-recording events, so progress updates itself across teams.</li>
+        <li>The underlying data model, written into the PRD.</li>
+      </ul>
+    </div>
+    <div class="panel task">
+      <div class="t">Quarterly compliance certificate</div>
+      <div class="rule"><span>Due:</span><b>Quarter-end + 5 business days</b><span class="arrow" style="color:var(--pink)">&rarr;</span><b>Wed 7 Oct 2026</b></div>
+      <ul class="sub">
+        <li><span class="box d"></span>Request certificate from borrower</li>
+        <li><span class="box d"></span>Check covenant figures</li>
+        <li><span class="box"></span>Send to agent for sign-off</li>
+      </ul>
+      <div class="flow"><span>Open</span><span>In progress</span><span class="on">In review</span><span>Approved</span><span class="x">Skipping review is blocked</span></div>
+      <p class="lbl" style="margin:10px 0 14px">Illustration with a made-up task.</p>
+      <div class="meter"><span>Projects using reminders</span><span class="v">~90%</span><div class="track"><div class="seg" style="width:90%;background:var(--pink)"></div></div></div>
+      <div class="meter"><span>Projects using rule-based due dates</span><span class="v">~30%</span><div class="track"><div class="seg" style="width:30%;background:var(--ink)"></div></div></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.proj{padding:22px 0;border-top:2px solid var(--ink)}
+.proj h3{font-size:21px;margin-bottom:8px}
+.proj .fig2{font-family:var(--disp);font-weight:600;color:var(--pink);margin-top:4px}
+.proj .next{font-size:15px;color:var(--mute)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="band alt" id="more"><div class="wrap">
+  <h2 class="sec-h">More projects</h2>
+  <div class="grid">
+    <article class="proj">
+      <h3>AI query assistant for custom data views</h3>
+      <p>Users build their own data views in SQL. I led development of an assistant that reads each view's SQL Server execution plan together with the database schema, context that outside AI tools don't have. It scores the view using rule-based plan metrics plus AI judgment and suggests prioritized query rewrites and indexes. Users apply the changes and run the view again.</p>
+      <p class="next">What I'd do next: automate that re-check loop, with approval before anything changes.</p>
+    </article>
+    <article class="proj">
+      <h3>Collateral module for real estate loans</h3>
+      <p>Real estate loans are secured by properties and often by individual units within them. I delivered a collateral module that records properties and units against a loan and handles their disposal.</p>
+    </article>
+    <article class="proj">
+      <h3>Loan syndication engine</h3>
+      <p>Extended the engine that handles lenders joining, leaving or transferring their share of a multi-lender loan. I argued for in-product calculations over an Excel-upload-only option and used a proof of concept to settle feasibility concerns. Each lender can now forecast its payments and see historical cash flows for its share.</p>
+      <p class="fig2">Supported events covering ~70 contracts and ~$2.3B</p>
+    </article>
+    <article class="proj">
+      <h3>API test automation framework</h3>
+      <p>Started API-based test automation with Python, Playwright and PyTest and drove the first implementation within 2 months. Other product teams adopted the framework afterwards.</p>
+      <p class="fig2">Regression suite cut from ~4 hours to 8 minutes</p>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.how h3{font-size:19px;margin-bottom:8px;padding-top:12px;border-top:2px solid var(--pink)}
+.how p{font-size:15px}
+.tools{margin-top:28px;font-size:15px}
+@media(max-width:900px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.how{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap">
+  <h2 class="sec-h">How I work</h2>
+  <div class="how">
+    <div><h3>Discovery</h3><p>User interviews, demos and feedback sessions with servicing users and client teams, plus competitive research, before anything goes on the roadmap.</p></div>
+    <div><h3>Prioritization</h3><p>RICE and MoSCoW to rank work, and PRDs in Confluence that state the problem, the rules and the data model.</p></div>
+    <div><h3>Delivery</h3><p>I own the Jira backlog and run refinement, story pointing, sprint reviews and retros, with a clear Definition of Done, UAT and release readiness.</p></div>
+    <div><h3>Technical depth</h3><p>A former Java and PL/SQL engineer. I validate financial calculations in SQL, prototype in Python and work through design trade-offs with engineers.</p></div>
+  </div>
+  <p class="tools"><b>Tools:</b> Jira, Confluence, Figma, Claude Design, Miro, SQL, Python, Excel, PowerPoint</p>
+</div></section>
+
+<style>
+.tl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px 16px;align-items:center;font-size:14px}
+.tl .bar{position:relative;height:28px}
+.tl .bar i{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--ink)}
+.tl .bar i.p{background:var(--pink)}
+.axis{position:relative;height:22px;font-size:13px;color:var(--mute)}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 56px;margin-top:36px}
+.job{padding:18px 0;border-top:1px solid var(--line)}
+.job h3{font-size:20px}
+.job .meta{font-size:14px;color:var(--mute);margin:4px 0 8px}
+.job p{font-size:15px}
+@media(max-width:760px){.jobs{grid-template-columns:1fr}.tl{grid-template-columns:96px minmax(0,1fr)}}
+</style>
+<section class="band alt" id="experience"><div class="wrap">
+  <h2 class="sec-h">Experience</h2>
+  <div class="tl" id="tl" aria-label="Career timeline, 2020 to 2026"></div>
+  <div class="jobs">
+    <div class="job">
+      <h3>Oxane Partners</h3>
+      <div class="meta">Product Manager · May 2024 to now · Gurugram<br>Designation: Senior Analyst (2024–25), Associate (2026–now)</div>
+      <p>Private credit software for global banks and asset managers: loan servicing, data views and workflow tools. In 2026 the platform supported $19B in primary agency servicing and about $170B in sub-servicing commitments. Value Champions Award, Q3 2024.</p>
+    </div>
+    <div class="job">
+      <h3>IIT Kharagpur, Vinod Gupta School of Management</h3>
+      <div class="meta">MBA · 2022 to 2024</div>
+      <p>General Secretary of the student council in 2023, the link between students, administration and faculty.</p>
+    </div>
+    <div class="job">
+      <h3>Optum Global Solutions</h3>
+      <div class="meta">Product Management Intern · May to Jun 2022</div>
+      <p>Researched US healthcare claims and receivables workflows and prototyped a new accounts-receivable experience in Figma.</p>
+    </div>
+    <div class="job">
+      <h3>Oracle Financial Services Software</h3>
+      <div class="meta">Associate Consultant · Sep 2020 to Mar 2022</div>
+      <p>Customized 40+ screens in Java and PL/SQL across Oracle FLEXCUBE and Oracle Banking Payments, including SWIFT messaging and RTGS for Southern African payment systems. Delivered central-bank upgrades and greenfield implementations in Africa and the Middle East, through UAT and deployment.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.rec2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.rec2 div{border-top:2px solid var(--ink);padding-top:12px}
+.rec2 b{font-family:var(--disp);font-size:19px;display:block;line-height:1.2;margin-bottom:6px}
+.rec2 span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.rec2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.rec2{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap">
+  <h2 class="sec-h">Recognition</h2>
+  <div class="rec2">
+    <div><b>Value Champions Award</b><span>Oxane Partners, Q3 2024</span></div>
+    <div><b>National Winner, The UltimatePM 2023</b><span>Product management case competition by Product Space and IIM Sambalpur, 1,800+ participants</span></div>
+    <div><b>National Runner-Up, Tally BizWiz 2022</b><span>Product development case competition by Tally Solutions, 3,800+ participants</span></div>
+    <div><b>AI Product Manager</b><span>Udacity certification</span></div>
+  </div>
+</div></section>
+</main>
+
+<style>
+.contact{background:#06222e;color:#e4f3f8}
+.contact h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+.contact .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.contact .btn{border-color:#e4f3f8;color:#e4f3f8}
+.contact .btn.solid{background:#ff2e7e;border-color:#ff2e7e;color:#fff}
+.contact p{max-width:60ch;color:#b9d3dc}
+footer{background:#06222e;color:#9dbbc6;font-size:14px;padding:18px max(5vw,16px);border-top:1px solid #1f4c5c}
+@media(max-width:700px){.contact .row{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact"><div class="wrap row">
+  <div>
+    <h2>Let's talk</h2>
+    <p>I'm interested in product roles in AI, fintech and real estate technology in Bengaluru. Email is the quickest way to reach me: vikas.b2.iitkgp@gmail.com</p>
+  </div>
+  <div class="cta">
+    <a class="btn solid" href="mailto:vikas.b2.iitkgp@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/vikas-basavaraja/">LinkedIn</a>
+    <a class="btn" href="Vikas_B_Resume.pdf">Resume</a>
+  </div>
+</div></section>
+<footer><div class="wrap">Vikas B · Product manager · 2026</div></footer>
+
+<script>
+{
+  const st = document.getElementById('steps');
+  st.innerHTML = Array.from({length: 20}, () => '<i></i>').join('');
+
+  const tl = document.getElementById('tl');
+  const t0 = 2020 + 8/12, t1 = 2027;
+  const pos = y => ((y - t0) / (t1 - t0) * 100).toFixed(2);
+  const rows = [
+    ['Oracle', 2020 + 8/12, 2022 + 3/12, ''],
+    ['Optum intern', 2022 + 4/12, 2022 + 6/12, ''],
+    ['IIT Kharagpur MBA', 2022 + 6/12, 2024 + 4/12, 'p'],
+    ['Oxane Partners', 2024 + 4/12, 2027, '']
+  ];
+  const ticks = [2021, 2022, 2023, 2024, 2025, 2026];
+  tl.innerHTML = rows.map(([n, a, b, c]) =>
+    `<span>${n}</span><div class="bar"><i class="${c}" style="left:${pos(a)}%;width:${Math.max(pos(b) - pos(a), 1.2)}%"></i></div>`
+  ).join('') + '<span></span><div class="axis">' + ticks.map(y => `<span style="left:${pos(y)}%">${y}</span>`).join('') + '</div>';
+}
+</script>
+</body>
+</html>
